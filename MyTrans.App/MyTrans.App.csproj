@@ -1,0 +1,309 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{E090332A-719D-4AEF-BB89-C19FD4099FBC}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>MyTrans.App</RootNamespace>
+    <AssemblyName>MyTrans.App</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Bunifu_UI_v1.4">
+      <HintPath>packages\Bunifu_UI_v1.52\Bunifu_UI_v1.4.dll</HintPath>
+    </Reference>
+    <Reference Include="MetroFramework">
+      <HintPath>packages\MetroModernUI.1.4.0.0\lib\net\MetroFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="MetroFramework.Design">
+      <HintPath>packages\MetroModernUI.1.4.0.0\lib\net\MetroFramework.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="MetroFramework.Fonts">
+      <HintPath>packages\MetroModernUI.1.4.0.0\lib\net\MetroFramework.Fonts.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Controles\Abord.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controles\Abord.Designer.cs">
+      <DependentUpon>Abord.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controles\Acceuil.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controles\Acceuil.Designer.cs">
+      <DependentUpon>Acceuil.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controles\Destination.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controles\Destination.Designer.cs">
+      <DependentUpon>Destination.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controles\Personne.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controles\Personne.Designer.cs">
+      <DependentUpon>Personne.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controles\Tarification.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controles\Tarification.Designer.cs">
+      <DependentUpon>Tarification.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controles\Vehicle.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controles\Vehicle.Designer.cs">
+      <DependentUpon>Vehicle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controles\Voyage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controles\Voyage.Designer.cs">
+      <DependentUpon>Voyage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Fomulaires\FormulaireDeBase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Fomulaires\FormulaireDeBase.Designer.cs">
+      <DependentUpon>FormulaireDeBase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Controles\Abord.resx">
+      <DependentUpon>Abord.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controles\Acceuil.resx">
+      <DependentUpon>Acceuil.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controles\Destination.resx">
+      <DependentUpon>Destination.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controles\Personne.resx">
+      <DependentUpon>Personne.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controles\Tarification.resx">
+      <DependentUpon>Tarification.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controles\Vehicle.resx">
+      <DependentUpon>Vehicle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controles\Voyage.resx">
+      <DependentUpon>Voyage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Fomulaires\FormulaireDeBase.fr-CD.resx">
+      <DependentUpon>FormulaireDeBase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Fomulaires\FormulaireDeBase.resx">
+      <DependentUpon>FormulaireDeBase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\system_information_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8_Tumblr_32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Food Truck_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tire_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Boy_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Direction_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Cheap 2_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Airplane_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Close Window_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Railcar_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Airplane Take Off_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Need For Speed_Color_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Location_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Menu_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Top Menu_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Close Window_2_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Settings_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Info_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Add List_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Schedule_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Checklist_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\File_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\View_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Support_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Help_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Add File_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Add New_32px2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Edit File_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Delete File_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Add New_24px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Add File_24px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Edit File_24px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Delete File_24px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\MyTrans.Metier\MyTrans.Metier.csproj">
+      <Project>{4d61ede5-4a22-4780-8235-ea47a2a25d86}</Project>
+      <Name>MyTrans.Metier</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MyTrans.Reporting\MyTrans.Reporting.csproj">
+      <Project>{51a18030-1b50-43b1-961d-916ac80624c4}</Project>
+      <Name>MyTrans.Reporting</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Ok_24px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Ok_12px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Info_12px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Info_18px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Ok_18px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Reset_18px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Air Pilot Hat_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\User_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Search_18px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\View_24px.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

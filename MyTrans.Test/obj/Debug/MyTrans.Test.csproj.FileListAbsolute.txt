@@ -1,0 +1,7 @@
+C:\Users\pc\Documents\Visual Studio 2015\Projects\MyTrans\MyTrans.Test\bin\Debug\MyTrans.Test.dll
+C:\Users\pc\Documents\Visual Studio 2015\Projects\MyTrans\MyTrans.Test\bin\Debug\MyTrans.Test.pdb
+C:\Users\pc\Documents\Visual Studio 2015\Projects\MyTrans\MyTrans.Test\bin\Debug\Microsoft.VisualStudio.QualityTools.UnitTestFramework.dll
+C:\Users\pc\Documents\Visual Studio 2015\Projects\MyTrans\MyTrans.Test\bin\Debug\fr\Microsoft.VisualStudio.QualityTools.UnitTestFramework.resources.dll
+C:\Users\pc\Documents\Visual Studio 2015\Projects\MyTrans\MyTrans.Test\obj\Debug\MyTrans.Test.csprojResolveAssemblyReference.cache
+C:\Users\pc\Documents\Visual Studio 2015\Projects\MyTrans\MyTrans.Test\obj\Debug\MyTrans.Test.dll
+C:\Users\pc\Documents\Visual Studio 2015\Projects\MyTrans\MyTrans.Test\obj\Debug\MyTrans.Test.pdb
